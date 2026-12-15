@@ -1,1 +1,15 @@
+Regles de syntaxe:
+1. Le nom des fonctions doivent avoir la premiere lettre en majuscules.
+Ex: ajour, Incorrect ! / Ajout, Correct ! 
 
+2. Si une fonction a pour nom le regroupement de plusieurs mots, la premiere lettre de chaque mot doit être en majuscules.
+Ex: envoidemessage, Incorrect ! / EnvoiDeMessage, Correct !
+
+3. Le nom des variables doit être en minuscules
+Ex: Indice = 0 ou INDICE = 0, Incorrect ! / indice = 0, Correct !
+
+4. Le nom des variables doit être précis et concret
+a = "Florent", Incorrect ! / nom = "Florent", Correct !
+
+5. Si les variables on des espaces dans sont nom alors il faut le representer par _ et pas d'autres symnoles
+num-croissants = 6, Incorrect ! / num_croissants = 6, Correct !
