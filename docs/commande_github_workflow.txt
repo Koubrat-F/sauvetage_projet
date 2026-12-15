@@ -1,0 +1,33 @@
+python3 -m venv .venv             # environnement isolé (une seule fois)
+source .venv/bin/activate         # à refaire à chaque nouveau terminal
+pip install -e ".[dev]"
+pytest
+pytest -v                   # affiche chaque test
+pytest tests/test_grid.py   # un seul fichier
+
+# 1. Repartir d'un main à jour
+git switch main
+git pull
+
+# 2. Créer la branche de la fonctionnalité
+git switch -c alice/energie-robot
+
+# 3. Travailler, tester, commit
+pytest
+git add src/sauvetage_projet/agent/ tests/test_energie.py
+git commit -m "Ajout de la gestion de l'énergie du robot"
+
+# 4. Pousser (le -u seulement pour la première fois sur cette branche)
+git push -u origin alice/energie-robot
+
+# 5. Nettoyage et nouvelle fonctionnalité
+git switch main
+git pull
+git branch -d alice/energie-robot       # -D si git refuse après un squash
+git switch -c alice/deplacement-robot
+
+# Si une fonctionnalité dure trop longtemps on peut ramener main dedans pour pas être largué 
+git switch main
+git pull
+git switch alice/energie-robot
+git merge main
