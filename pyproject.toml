@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sauvetage_projet"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [] # bibliothèques nécessaires pour executer le projet
+
+[project.optional-dependencies]
+dev = ["pytest"] # outils nécessaires pour développer
+
+# recherche automatique des packages
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# dossier ou pytest cherche les tests
+[tool.pytest.ini_options]
+testpaths = ["tests"]
