@@ -18,6 +18,7 @@ class Map:
         self.hauteur=self.ligne* self.taille_case
         grille=donnees["grille"]
         self.grille_case=[]
+        
         for i, ligne in enumerate(grille):
             ligne_case=[]
             for j, terrain in enumerate(ligne):

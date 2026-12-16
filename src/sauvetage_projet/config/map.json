@@ -10,5 +10,6 @@
     ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
     ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
     ["IMMEUBLE","ROUTE","ROUTE","ROUTE","ROUTE"]
-]
+],
+"victime":[[2,5,3],[3,6,1]]
 }

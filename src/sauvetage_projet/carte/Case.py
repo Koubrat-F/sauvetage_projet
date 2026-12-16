@@ -10,6 +10,8 @@ class Case :
         self.colonne=colonne
         self.terrain=terrain
         self.taille=taille
+        self.victime = None
+        self.agent =None
         
         images = {
             Terrain.IMMEUBLE : ASSET_DIR / "immeuble_dessin.jpg",
@@ -28,3 +30,20 @@ class Case :
         x=self.colonne * self.taille
         y=self.ligne * self.taille
         screen.blit(self.image,(x,y))
+        if self.victime != None:
+            self.victime.draw(screen,self.taille,self.colonne,self.ligne)
+    
+    def ajout_victime(self,new_victime):
+        if self.victime== None :
+            self.victime = new_victime
+        
+    
+    def ajout_agent(self, new_agent):
+        self.agent = self.agent + new_agent
+    
+    def remove_victime(self, old_victime):
+        self.victime= None
+    def remove_agent(self, old_agent):
+        self.agent.remove(old_agent)
+
+        
