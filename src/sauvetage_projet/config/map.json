@@ -1,0 +1,14 @@
+{
+    "dimensions":{
+        "lignes":5,
+        "colonnes":5,
+        "taille_case":100
+    },
+
+    "grille":[["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","ROUTE","ROUTE","ROUTE","ROUTE"]
+]
+}
