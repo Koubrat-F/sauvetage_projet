@@ -1,3 +1,5 @@
+sudo apt update
+sudo apt install python3-venv
 python3 -m venv .venv             # environnement isolé (une seule fois)
 source .venv/bin/activate         # à refaire à chaque nouveau terminal
 pip install -e ".[dev]"
