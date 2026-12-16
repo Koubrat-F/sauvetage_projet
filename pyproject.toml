@@ -9,7 +9,7 @@ requires-python = ">=3.12"
 dependencies = [] # bibliothèques nécessaires pour executer le projet
 
 [project.optional-dependencies]
-dev = ["pytest"] # outils nécessaires pour développer
+dev = ["pytest", "pytest-cov"] # outils nécessaires pour développer
 
 # recherche automatique des packages
 [tool.setuptools.packages.find]
