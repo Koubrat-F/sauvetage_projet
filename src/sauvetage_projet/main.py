@@ -19,7 +19,6 @@ screen_manager.switch_to("menu")
 
 
 running= True
- 
 while running:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:

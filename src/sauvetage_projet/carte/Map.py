@@ -1,8 +1,8 @@
-from carte.Case import Case
+from .Case import Case
 import json
 import pygame
 from pathlib import Path 
-from carte.Terrain import Terrain
+from .Terrain import Terrain
 PROJECT_DIR= Path(__file__).resolve().parent.parent
 MAP_FILE= PROJECT_DIR / "config"/"map.json"
 class Map:

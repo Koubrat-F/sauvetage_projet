@@ -1,6 +1,6 @@
 import pygame
 from pathlib import Path 
-from carte.Terrain import Terrain
+from .Terrain import Terrain
 PROJECT_DIR= Path(__file__).resolve().parent.parent
 ASSET_DIR= PROJECT_DIR / "assets"
 class Case :
