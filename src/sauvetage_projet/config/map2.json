@@ -1,0 +1,17 @@
+{
+    "dimensions":{
+        "lignes":5,
+        "colonnes":5,
+        "taille_case":100
+    },
+
+    "grille":[["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","FEUX","ROUTE","IMMEUBLE","ROUTE"],
+    ["IMMEUBLE","ROUTE","ROUTE","ROUTE","ROUTE"]
+],
+"victime":[[2,5,3],[3,5,1]],
+"agent":[],
+"base":[2,3]
+}
