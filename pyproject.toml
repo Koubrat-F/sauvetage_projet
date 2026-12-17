@@ -9,7 +9,7 @@ requires-python = ">=3.10"
 
 #BIBLIO ICIIII
 
-dependencies = ["pygame"] # bibliothèques nécessaires pour executer le projet
+dependencies = ["pygame-ce"] # bibliothèques nécessaires pour executer le projet
 
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov"] # outils nécessaires pour développer
@@ -21,6 +21,10 @@ where = ["src"]
 # dossier ou pytest cherche les tests
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "--cov=sauvetage_projet --cov-report=term-missing"
 
 [tool.coverage.run]
 omit = ["*/screen/*","*/main.py"]
+
+[tool.coverage.report]
+fail_under = 50
